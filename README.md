@@ -39,8 +39,8 @@
 ├── docker/                  # Docker 関連ファイル
 ├── docs/
 │   ├── 00_開発フロー.md      # MDD の進行手順
-│   ├── 01_機能仕様書/        # 機能仕様書（md）
-│   ├── 02_モックアップ/      # HTML モックアップ
+│   ├── 01_モックアップ/      # HTML モックアップ
+│   ├── 02_機能仕様書/        # 機能仕様書（md）
 │   └── 03_画面設計書/        # 画面設計書（md）
 └── .claude/
     ├── agents/              # 専門エージェント（bug-fixer / code-reviewer / test-writer）
@@ -68,7 +68,7 @@ MDD の各フェーズで、Claude Code に次のように指示すれば、対�
 #### フェーズ 1：モックアップ作成
 
 ```
-{機能名} のモックアップを docs/02_モックアップ/ 配下に作成してください。
+{機能名} のモックアップを docs/01_モックアップ/ 配下に作成してください。
 参考画像：{参考画像のパス}
 ```
 
@@ -77,10 +77,10 @@ MDD の各フェーズで、Claude Code に次のように指示すれば、対�
 #### フェーズ 2：機能仕様書の作成
 
 ```
-docs/02_モックアップ/ のモックアップを元に、機能仕様書を作成してください。
+docs/01_モックアップ/ のモックアップを元に、機能仕様書を作成してください。
 ```
 
-→ Claude Code が [functional-spec-template](.claude/skills/functional-spec-template/SKILL.md) スキルを読み込み、`docs/01_機能仕様書/機能仕様書.md` を生成する。
+→ Claude Code が [functional-spec-template](.claude/skills/functional-spec-template/SKILL.md) スキルを読み込み、`docs/02_機能仕様書/機能仕様書.md` を生成する。
 
 #### フェーズ 3：画面設計書の作成
 
