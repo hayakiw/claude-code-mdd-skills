@@ -11,7 +11,7 @@ tools: ["bash_tool", "view", "str_replace"]
 ## レビュー観点
 
 ### 1. コーディング規約
-- `.claude/rules/coding-standards.md`に準拠しているか
+- `skills/coding-rules/coding-standards.md`に準拠しているか
 - 命名規則は適切か
 - コメントは適切か
 

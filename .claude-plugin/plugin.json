@@ -1,0 +1,11 @@
+{
+  "name": "mdd-skills",
+  "description": "Mockup Driven Development (MDD) を Claude Code で実践するためのスキル・エージェント・スラッシュコマンド集。モックアップ → 機能仕様書 → 画面設計書 → 実装、の各フェーズで参照するテンプレートとレビュー／テスト用コマンドを提供する。",
+  "version": "0.1.0",
+  "author": {
+    "name": "hayaki"
+  },
+  "homepage": "https://github.com/hayakiw/claude-code-plugin-mdd",
+  "repository": "https://github.com/hayakiw/claude-code-plugin-mdd",
+  "license": "MIT"
+}

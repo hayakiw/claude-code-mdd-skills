@@ -29,7 +29,7 @@ tools: ["bash_tool", "view", "str_replace"]
 - 動作確認
 
 ### 5. レビュー
-- `.claude/rules/common-mistakes.md`に追加すべきか検討
+- `skills/coding-rules/common-mistakes.md`に追加すべきか検討
 
 ## よくあるバグパターン
 

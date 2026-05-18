@@ -7,39 +7,3 @@ Thumbs.db
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
-
-# 環境変数（.env.example は残す）
-.env
-.env.local
-.env.*.local
-
-# Python / FastAPI
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Node / Next.js
-node_modules/
-.next/
-out/
-dist/
-build/
-.turbo/
-*.tsbuildinfo
-
-# ログ
-*.log
-logs/
-
-# Docker（永続化ボリューム）
-docker/mysql/data/
-
-# テストカバレッジ
-coverage/
-.coverage
-htmlcov/
